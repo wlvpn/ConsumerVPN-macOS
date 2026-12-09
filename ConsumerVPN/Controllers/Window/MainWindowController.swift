@@ -109,7 +109,8 @@ class MainWindowController : BaseWindowController {
         
         themeWindow()
         
-        if ApiManagerHelper.shared.isUserLogin() {
+        // No active user means not signed in or inactive/closed account, so show login view.
+        if ApiManagerHelper.shared.isUserActive() {
             manageConnectionViews()
         } else {
             customBarItems = loginViewController.getCustomBarItems()
