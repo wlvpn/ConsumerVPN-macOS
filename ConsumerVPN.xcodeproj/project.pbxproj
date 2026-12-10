@@ -266,6 +266,8 @@
 		F5C16D9E489B022C362C6963 /* NSColor+HexColor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSColor+HexColor.h"; sourceTree = "<group>"; };
 		F5C16E1149EDAEB4FD391043 /* ServerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ServerViewController.swift; sourceTree = "<group>"; };
 		F5C16E279F4B7BD180BC9188 /* NSColor+HexColor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSColor+HexColor.m"; sourceTree = "<group>"; };
+		F605598A30C996F00031C3B7 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		F605598B30C996F00031C3B7 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		F6064BF42F91427100D50A2B /* OpenVPN+NE Implementation.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "OpenVPN+NE Implementation.md"; sourceTree = "<group>"; };
 		F6064BF52F91427100D50A2B /* VPNOpenVPNSettings.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = VPNOpenVPNSettings.md; sourceTree = "<group>"; };
 		F624649F2E5F41BD00BB1BF7 /* Binaries Size.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "Binaries Size.md"; sourceTree = "<group>"; };
@@ -415,6 +417,8 @@
 			isa = PBXGroup;
 			children = (
 				F6D15F162C734D0400667D5E /* Version.xcconfig */,
+				F605598A30C996F00031C3B7 /* LICENSE */,
+				F605598B30C996F00031C3B7 /* README.md */,
 				453BC19C1C172D6900E2FA80 /* ConsumerVPN */,
 				F66ED4DD2CFF4AD3001F6DF5 /* SDK */,
 				456C13E52440FB7500A65BDE /* Theme */,
